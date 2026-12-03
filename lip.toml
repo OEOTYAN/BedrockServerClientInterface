@@ -7,7 +7,8 @@ name = "BedrockServerClientInterface"
 description = "wow"
 tags = [
     "platform:levilamina",
-    "type:mod"
+    "type:mod",
+    "library"
 ]
 
 # The default variant has an entry for each side: the server build for servers and the client
